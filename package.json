@@ -19,7 +19,7 @@
   "engines": {
     "node": ">=22"
   },
-  "packageManager": "pnpm@10.34.9",
+  "packageManager": "pnpm@10.34.10",
   "prettier": "@cyc-seattle/ts-config/prettier",
   "exports": {
     ".": {
@@ -47,7 +47,7 @@
   },
   "devDependencies": {
     "@amiceli/vitest-cucumber": "^8.0.0",
-    "@cyc-seattle/ts-config": "^0.1.2",
+    "@cyc-seattle/ts-config": "^0.2.0",
     "@types/node": "^22.20.5",
     "eslint": "^9.39.5",
     "prettier": "^3.9.10",
